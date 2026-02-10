@@ -1,4 +1,4 @@
-# 🚀 Nama Project
+# 🚀 Corevia Project
 
 Deskripsi singkat tentang project ini.
 
